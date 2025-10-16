@@ -1,0 +1,12 @@
+.klasa ul {
+    width:10%;
+    float: left;
+    list-style-type:"■ ";
+}
+ul li a {
+    text-decoration: none;
+    color:black;
+}
+.clear-fix {
+    clear: both;
+}
